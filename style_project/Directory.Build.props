@@ -1,0 +1,11 @@
+<Project>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+    </ClCompile>
+    <PreBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -File "$(MSBuildThisFileDirectory)tools\check_style.ps1" "$(MSBuildThisFileDirectory)src"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+</Project>
